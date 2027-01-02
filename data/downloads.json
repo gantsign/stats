@@ -17280,6 +17280,12 @@
         "repository_name": "ansible-role-lightdm"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 8393.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible-role-lightdm"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 1313.0,
         "downloads_delta": 0.0,
@@ -34566,6 +34572,12 @@
         "repository_name": "ansible-role-maven-notifier"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 4903.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible-role-maven-notifier"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 2009.0,
         "downloads_delta": 22.0,
@@ -51831,6 +51843,12 @@
         "data_at": "2026-12-31T18:19:07.000Z",
         "downloads_count": 84744.0,
         "downloads_delta": 10.0,
+        "repository_name": "ansible-role-keyboard"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 84754.0,
+        "downloads_delta": 9.0,
         "repository_name": "ansible-role-keyboard"
     },
     {
@@ -69121,6 +69139,12 @@
     },
     {
         "data_at": "2026-12-31T18:19:07.000Z",
+        "downloads_count": 5035.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible-role-audio"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
         "downloads_count": 5035.0,
         "downloads_delta": 0.0,
         "repository_name": "ansible-role-audio"
@@ -86418,6 +86442,12 @@
         "repository_name": "ansible-role-intellij"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 84862.0,
+        "downloads_delta": 3.0,
+        "repository_name": "ansible-role-intellij"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 1370.0,
         "downloads_delta": 15.0,
@@ -103705,6 +103735,12 @@
     },
     {
         "data_at": "2026-12-31T18:19:07.000Z",
+        "downloads_count": 5186.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible-role-apt"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
         "downloads_count": 5186.0,
         "downloads_delta": 0.0,
         "repository_name": "ansible-role-apt"
@@ -121002,6 +121038,12 @@
         "repository_name": "ansible-role-visual-studio-code"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 233285.0,
+        "downloads_delta": 53.0,
+        "repository_name": "ansible-role-visual-studio-code"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 8074.0,
         "downloads_delta": 98.0,
@@ -138279,6 +138321,12 @@
         "data_at": "2026-12-31T18:19:07.000Z",
         "downloads_count": 367231.0,
         "downloads_delta": 50.0,
+        "repository_name": "ansible-role-maven"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 367281.0,
+        "downloads_delta": 63.0,
         "repository_name": "ansible-role-maven"
     },
     {
@@ -155574,6 +155622,12 @@
         "repository_name": "ansible-role-java"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 218685.0,
+        "downloads_delta": 38.0,
+        "repository_name": "ansible-role-java"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 2851.0,
         "downloads_delta": 19.0,
@@ -172866,6 +172920,12 @@
         "repository_name": "ansible-role-oh-my-zsh"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 356949.0,
+        "downloads_delta": 79.0,
+        "repository_name": "ansible-role-oh-my-zsh"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 1327.0,
         "downloads_delta": 15.0,
@@ -190141,6 +190201,12 @@
     },
     {
         "data_at": "2026-12-31T18:19:07.000Z",
+        "downloads_count": 8286.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible-role-pin-to-launcher"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
         "downloads_count": 8286.0,
         "downloads_delta": 0.0,
         "repository_name": "ansible-role-pin-to-launcher"
@@ -207438,6 +207504,12 @@
         "repository_name": "ansible-role-default-web-browser"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 7879.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible-role-default-web-browser"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 1030.0,
         "downloads_delta": 15.0,
@@ -224727,6 +224799,12 @@
         "data_at": "2026-12-31T18:19:07.000Z",
         "downloads_count": 23259.0,
         "downloads_delta": 16.0,
+        "repository_name": "ansible-role-inotify"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 23275.0,
+        "downloads_delta": 7.0,
         "repository_name": "ansible-role-inotify"
     },
     {
@@ -242034,6 +242112,12 @@
         "repository_name": "ansible-role-gnome-proxy"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 5558.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible-role-gnome-proxy"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 1257.0,
         "downloads_delta": 1.0,
@@ -259314,6 +259398,12 @@
         "repository_name": "ansible-role-golang"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 603057.0,
+        "downloads_delta": 138.0,
+        "repository_name": "ansible-role-golang"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 1005.0,
         "downloads_delta": 0.0,
@@ -276589,6 +276679,12 @@
     },
     {
         "data_at": "2026-12-31T18:19:07.000Z",
+        "downloads_count": 6457.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible-role-intellij-plugins"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
         "downloads_count": 6457.0,
         "downloads_delta": 0.0,
         "repository_name": "ansible-role-intellij-plugins"
@@ -293874,6 +293970,12 @@
         "repository_name": "ansible-role-visual-studio-code-extensions"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 19196.0,
+        "downloads_delta": 1.0,
+        "repository_name": "ansible-role-visual-studio-code-extensions"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 1331.0,
         "downloads_delta": 15.0,
@@ -311149,6 +311251,12 @@
     },
     {
         "data_at": "2026-12-31T18:19:07.000Z",
+        "downloads_count": 5512.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible-role-kubernetes"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
         "downloads_count": 5512.0,
         "downloads_delta": 0.0,
         "repository_name": "ansible-role-kubernetes"
@@ -328431,6 +328539,12 @@
         "data_at": "2026-12-31T18:19:07.000Z",
         "downloads_count": 91818.0,
         "downloads_delta": 8.0,
+        "repository_name": "ansible-role-postman"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 91826.0,
+        "downloads_delta": 9.0,
         "repository_name": "ansible-role-postman"
     },
     {
@@ -345738,6 +345852,12 @@
         "repository_name": "ansible_role_antigen"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 120303.0,
+        "downloads_delta": 7.0,
+        "repository_name": "ansible_role_antigen"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 170.0,
         "downloads_delta": 0.0,
@@ -363042,6 +363162,12 @@
         "repository_name": "ansible_role_git_credential_manager"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 6297.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_git_credential_manager"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 164.0,
         "downloads_delta": 0.0,
@@ -380329,6 +380455,12 @@
     },
     {
         "data_at": "2026-12-31T18:19:07.000Z",
+        "downloads_count": 3389.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_hub"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
         "downloads_count": 3389.0,
         "downloads_delta": 0.0,
         "repository_name": "ansible_role_hub"
@@ -397638,6 +397770,12 @@
         "repository_name": "ansible_role_antigen_bundles"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 7307.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_antigen_bundles"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 197.0,
         "downloads_delta": 0.0,
@@ -414930,6 +415068,12 @@
         "repository_name": "ansible_role_sdkman"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 9620.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_sdkman"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 116.0,
         "downloads_delta": 0.0,
@@ -432217,6 +432361,12 @@
     },
     {
         "data_at": "2026-12-31T18:19:07.000Z",
+        "downloads_count": 4615.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_sdkman_init"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
         "downloads_count": 4615.0,
         "downloads_delta": 0.0,
         "repository_name": "ansible_role_sdkman_init"
@@ -449526,6 +449676,12 @@
         "repository_name": "ansible_role_backup"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 3250.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_backup"
+    },
+    {
         "data_at": "2018-09-04T10:09:41.000Z",
         "downloads_count": 40.0,
         "downloads_delta": 0.0,
@@ -466803,6 +466959,12 @@
         "data_at": "2026-12-31T18:19:07.000Z",
         "downloads_count": 54780.0,
         "downloads_delta": 1.0,
+        "repository_name": "ansible_role_minikube"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 54781.0,
+        "downloads_delta": 0.0,
         "repository_name": "ansible_role_minikube"
     },
     {
@@ -484095,6 +484257,12 @@
         "data_at": "2026-12-31T18:19:07.000Z",
         "downloads_count": 62381.0,
         "downloads_delta": 9.0,
+        "repository_name": "ansible_role_helm"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 62390.0,
+        "downloads_delta": 5.0,
         "repository_name": "ansible_role_helm"
     },
     {
@@ -501398,6 +501566,12 @@
     {
         "data_at": "2026-12-31T18:19:07.000Z",
         "downloads_count": 25626.0,
+        "downloads_delta": 1.0,
+        "repository_name": "ansible_role_ctop"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 25627.0,
         "downloads_delta": 1.0,
         "repository_name": "ansible_role_ctop"
     },
@@ -518706,6 +518880,12 @@
         "repository_name": "ansible_role_git_user"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 5113.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_git_user"
+    },
+    {
         "data_at": "2018-09-10T10:31:52.000Z",
         "downloads_count": 4.0,
         "downloads_delta": 5.0,
@@ -535962,6 +536142,12 @@
         "repository_name": "ansible_role_kompose"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 3426.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_kompose"
+    },
+    {
         "data_at": "2018-09-18T10:37:18.000Z",
         "downloads_count": 4.0,
         "downloads_delta": 23.0,
@@ -553170,6 +553356,12 @@
         "repository_name": "ansible_role_pyenv"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 14443.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_pyenv"
+    },
+    {
         "data_at": "2018-09-25T10:41:21.000Z",
         "downloads_count": 0.0,
         "downloads_delta": 0.0,
@@ -570348,6 +570540,12 @@
         "repository_name": "ansible_role_intellij_jdks"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 3600.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_intellij_jdks"
+    },
+    {
         "data_at": "2018-09-29T10:42:58.000Z",
         "downloads_count": 6.0,
         "downloads_delta": 1.0,
@@ -587502,6 +587700,12 @@
         "repository_name": "ansible_role_fd"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 2808.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_fd"
+    },
+    {
         "data_at": "2018-09-29T10:42:58.000Z",
         "downloads_count": 4.0,
         "downloads_delta": 1.0,
@@ -604629,6 +604833,12 @@
         "data_at": "2026-12-31T18:19:07.000Z",
         "downloads_count": 42217.0,
         "downloads_delta": 25.0,
+        "repository_name": "ansible_role_bat"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 42242.0,
+        "downloads_delta": 22.0,
         "repository_name": "ansible_role_bat"
     },
     {
@@ -621774,6 +621984,12 @@
         "repository_name": "ansible_role_timezone"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 4991.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_timezone"
+    },
+    {
         "data_at": "2018-10-09T11:04:14.000Z",
         "downloads_count": 5.0,
         "downloads_delta": 0.0,
@@ -638856,6 +639072,12 @@
         "repository_name": "ansible_role_pwquality"
     },
     {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 4590.0,
+        "downloads_delta": 6.0,
+        "repository_name": "ansible_role_pwquality"
+    },
+    {
         "data_at": "2019-10-07T13:45:28.000Z",
         "downloads_count": 28.0,
         "downloads_delta": 0.0,
@@ -653773,6 +653995,12 @@
     },
     {
         "data_at": "2026-12-31T18:19:07.000Z",
+        "downloads_count": 1995.0,
+        "downloads_delta": 0.0,
+        "repository_name": "ansible_role_swapspace"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
         "downloads_count": 1995.0,
         "downloads_delta": 0.0,
         "repository_name": "ansible_role_swapspace"
@@ -668697,6 +668925,12 @@
         "data_at": "2026-12-31T18:19:07.000Z",
         "downloads_count": 20337.0,
         "downloads_delta": 24.0,
+        "repository_name": "ansible_role_zswap"
+    },
+    {
+        "data_at": "2027-01-01T18:39:21.000Z",
+        "downloads_count": 20361.0,
+        "downloads_delta": 23.0,
         "repository_name": "ansible_role_zswap"
     }
 ]
